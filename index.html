@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1d130f">
+  <title>弈友物语 · 新时代围棋的社区</title>
+  <meta name="description" content="了解弈友物语的死活练习、官子陪练、AI 对练与棋局讨论，走进棋舍，看看菌猪和包牛所在的三处棋室。">
+  <link rel="icon" href="pig.webp">
+  <link rel="preload" href="cover.webp" as="image">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="download.css">
+  <script defer src="site.js"></script>
+  <script defer src="download.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="ridge-shapes" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="down" viewBox="0 0 24 24">
+        <path d="M12 2v14m-6-6 6 6 6-6M3 16v4a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-4"/>
+      </symbol>
+      <path id="far-hills" d="M0 53 C36 48 44 23 67 32 S106 57 151 61 Q180 65 192 60 C206 51 217 55 229 52 Q250 46 277 36 Q295 28 305 31 C335 39 342 59 397 61 Q438 75 472 68 C506 59 514 70 541 74 Q623 95 710 90 C764 89 768 72 808 69 Q839 64 852 58 C880 50 898 66 931 70 S1016 90 1064 80 Q1085 74 1106 71 C1126 69 1132 48 1150 48 Q1164 50 1173 46 C1202 32 1244 66 1277 62 Q1309 61 1349 46 Q1364 38 1379 40 C1415 44 1423 9 1452 16 Q1479 26 1498 26 C1535 23 1568 50 1600 45 V165 H0Z"/>
+      <path id="mid-hills" d="M0 30 C51 41 68 65 99 68 Q114 71 135 68 C175 63 199 88 241 87 S296 78 317 82 Q377 94 398 95 C451 97 459 80 493 79 C517 78 530 61 559 66 Q582 72 600 73 C631 74 648 103 746 99 Q807 96 845 101 C938 115 1002 80 1033 84 S1115 91 1171 79 Q1204 66 1236 71 C1284 80 1319 51 1350 54 Q1386 63 1413 62 C1497 64 1542 12 1600 25 V165 H0Z"/>
+      <path id="near-hills" d="M0 74 C113 121 213 82 378 111 S595 136 731 120 C906 97 1030 149 1245 110 C1354 90 1455 121 1600 67 V165 H0Z"/>
+    </defs>
+  </svg>
+  <header id="topbar">
+    <a class="crest" aria-label="弈友物语首页" href="#cover">
+      <svg viewBox="-1 -1 38 38" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3">
+        <path d="M18 1Q23 1 26 6Q31 6 32 12Q38 19 30 25Q29 32 22 33Q18 37 13 33Q6 32 5 25Q-2 19 4 12Q5 6 11 6Q14 1 18 1Z"/>
+        <path d="M9 9h18v18H9zM15 9v18m6-18v18M9 15h18M9 21h18" stroke-width="1.1"/>
+        <circle cx="21" cy="15" r="5.4" fill="currentColor"/><circle cx="14" cy="22" r="5.4" fill="#281b16"/>
+      </svg>
+    </a>
+    <nav id="sections" aria-label="网站导航">
+      <a href="#cover" aria-current="page">首页</a>
+      <button type="button" aria-controls="menu-intro" aria-expanded="false">走进弈友</button>
+      <button type="button" aria-controls="menu-help" aria-expanded="false">帮助中心</button>
+    </nav>
+  </header>
+<main>
+<div data-page id="home">
+<section id="cover" aria-label="首页">
+  <div class="scene">
+    <div id="stage">
+      <img id="room" src="cover.webp" width="2560" height="1440" alt="月夜的棋室里，菌猪和包牛坐在一盘棋前" fetchpriority="high" draggable="false">
+    </div>
+  </div>
+  <section class="invitation" aria-labelledby="wordmark">
+    <h1 id="wordmark"><img src="yiyou.png" alt="弈友物语" width="2172" height="724" draggable="false"></h1>
+    <p><i></i>新时代围棋的社区<i></i></p>
+    <a class="download" href="#get-client">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 4.2 10.1 3v8.2H1zm10.6-1.4L23 1.1v10.1H11.6zM1 12.7h9.1V21L1 19.7zm10.6 0H23v10.2l-11.4-1.7z"/></svg>
+      <span id="edition-cta">查看版本</span>
+    </a>
+  </section>
+  <a class="explore" href="#film" aria-label="往下看弈友物语实机短片">
+    <svg viewBox="0 0 52 22" aria-hidden="true"><path d="M1 4h11l14 10L40 4h11M20 14l6 5 6-5"/></svg>
+  </a>
+  <svg class="horizon" viewBox="0 0 1600 160" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <use href="#far-hills"/>
+    <use href="#mid-hills"/>
+    <use href="#near-hills"/>
+  </svg>
+</section>
+
+
+<section id="film" class="chapter paper">
+  <div class="wrap split">
+    <div class="copy">
+      <span class="kicker">弈友物语 · 开发中</span>
+      <h2>写给棋友</h2>
+      <p><span>我想做个能自己练棋，</span><span>也能和朋友一起复盘的地方。</span></p>
+      <p>原本想在这里写些棋友的故事。说实话，现在能写的还不多，我也没想好怎么写。</p>
+      <p>先放一段实机录像，给你看看现在的样子。</p>
+      <a class="read" href="#about">走进弈友</a>
+    </div>
+    <figure class="art-frame">
+      <video controls playsinline preload="none" poster="courtyard.webp" src="goban.mp4" aria-label="弈友物语棋室实机短片"></video>
+    </figure>
+  </div>
+  <svg class="horizon" viewBox="0 0 1600 160" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <use href="#far-hills"/>
+    <use href="#mid-hills"/>
+    <use href="#near-hills"/>
+  </svg>
+</section>
+<section class="chapter ink highlights" aria-labelledby="highlights-title">
+  <div class="wrap">
+    <span class="kicker">弈友物语 · 实机画面</span>
+    <h2 id="highlights-title">棋盘内外</h2>
+    <div class="glimpses">
+      <a href="#scenery">
+        <img src="near.webp" alt="暖灯下的棋盘和棋罐" loading="lazy">
+        <span>棋室风光</span>
+        <h3>灯下的棋盘</h3>
+      </a>
+      <a href="#community-line">
+        <img src="variation.webp" alt="示例棋谱中右上角的六手变化" loading="lazy">
+        <span>棋局讨论（示例）</span>
+        <h3>第 73 手的变化图</h3>
+      </a>
+      <a href="#partners">
+        <img src="pair.webp" alt="两位伙伴坐在棋盘对面" loading="lazy">
+        <span>棋室伙伴</span>
+        <h3>菌猪和包牛</h3>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="chapter dusk" aria-label="弈友物语版本介绍">
+  <h2><span class="invitation-ink"><img src="invitation-short.png" alt="下盘棋，等你入座" width="2172" height="724"></span></h2>
+  <div class="client-options" id="get-client">
+    <div class="editions" role="group" aria-label="选择版本">
+      <button class="edition full" disabled type="button" aria-haspopup="dialog" aria-controls="both" aria-label="完整版" aria-describedby="full-label full-status">
+        <span class="stone" aria-hidden="true"><i></i></span>
+        <span class="lettering" aria-hidden="true">完整版<b class="seal">推荐</b></span>
+        <span class="includes" id="full-label">游戏本体<span class="plus">＋</span><span class="latin">KataGo</span> 引擎</span>
+        <span class="action">
+          <svg hidden aria-hidden="true"><use href="#down"/></svg><span id="full-status">下载即将开放</span>
+        </span>
+      </button>
+      <a class="edition lite" aria-disabled="true" data-file="client" aria-label="轻量版" aria-describedby="lite-label lite-status">
+        <span class="stone" aria-hidden="true"><i></i></span>
+        <span class="lettering" aria-hidden="true">轻量版</span>
+        <span class="includes" id="lite-label">仅游戏本体</span>
+        <span class="action">
+          <svg hidden aria-hidden="true"><use href="#down"/></svg><span id="lite-status">下载即将开放</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+</div>
+
+<div data-page id="intro" class="reader product paper" hidden>
+<div class="entries">
+<section id="about" data-topic="关于弈友物语" class="chapter pavilion paper">
+  <div class="wrap">
+    <div class="copy">
+      <span class="kicker">走进弈友</span>
+      <h2>关于弈友物语</h2>
+      <p class="lead">从自己下过的一盘棋开始。</p>
+      <p>在电脑上打开一份 SGF 棋谱，找到当时拿不准的那一手，换个走法再试试。</p>
+      <p>想多练几次，可以把局面存成死活题或官子题。也可以让 AI 接手你的棋，看它会怎么下。</p>
+      <a class="read" href="#study">看看怎么练棋</a>
+    </div>
+  </div>
+</section>
+
+<section id="study" data-topic="围棋训练" class="chapter paper showcase" aria-labelledby="study-title">
+  <div class="wrap screen-gallery">
+    <div class="copy">
+      <div class="chapter-mark" aria-hidden="true">壹</div>
+      <h2 id="study-title">围棋训练</h2>
+      <p class="lead">下过的棋，也能变成练习题。</p>
+      <div class="screen-list study-list" role="group" aria-label="切换围棋训练实机画面">
+        <button type="button" aria-pressed="true" aria-controls="study-life">
+          <span class="thumb"><img src="training-life.webp" alt="" loading="lazy"></span>
+          <strong>死活练习</strong>
+          <span class="explanation">从自己的实战里挑出死活题。先算一算怎么救、怎么杀，再对照原谱。</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="study-endgame">
+          <span class="thumb"><img src="training-endgame.webp" alt="" loading="lazy"></span>
+          <strong>官子陪练</strong>
+          <span class="explanation">回到收官时，和包牛把这盘棋下完。换个次序，能不能多收一目？</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="study-duel">
+          <span class="thumb"><img src="duel-self.webp" alt="" loading="lazy"></span>
+          <strong>AI 对练</strong>
+          <span class="explanation">让 AI 接手你这边的棋，学它如何应对。也可以让 AI 扮演对手，自己来下。</span>
+        </button>
+      </div>
+    </div>
+    <figure class="screen-picture study-picture" id="study-picture">
+      <div class="art-frame">
+        <div class="screen-scroll" id="study-viewport" role="region" aria-label="围棋训练实机截图">
+          <div class="screen-page">
+            <img id="study-life" data-focus=".30" src="training-life.webp" alt="死活练习题单，左侧是白棋第 48 手的局面，右侧可按救棋和杀棋选题" width="1800" height="1125" loading="lazy">
+            <img id="study-endgame" data-focus=".50" src="training-endgame.webp" alt="竹林棋室里的官子练习，包牛坐在棋盘对面，白棋先行" width="1800" height="1125" loading="lazy" hidden>
+            <div id="study-duel" hidden>
+              <img id="duel-self" data-focus=".50" src="duel-self.webp" alt="原谱第 73 手后，白子在菌猪一侧，AI 接手你的白棋示范，你换执黑棋试招" width="1800" height="1125" loading="lazy">
+              <img id="duel-rival" data-focus=".50" src="duel-rival.webp" alt="同一局面，白子在你手边，你照原谱执白，AI 扮演黑方对手" width="1800" height="1125" loading="lazy" hidden>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption>
+        <span aria-live="polite">实机画面　·　<span class="screen-name">死活练习</span></span>
+        <span class="duel-views" role="group" aria-label="切换 AI 对练实机画面，本局你原本执白" hidden>
+          <span>原谱你执白</span>
+          <button type="button" aria-pressed="true" aria-controls="duel-self">AI 执白示范</button>
+          <button type="button" aria-pressed="false" aria-controls="duel-rival">AI 执黑陪练</button>
+        </span>
+        <span class="pan-hint">← 左右滑动查看 →</span>
+        <button type="button" class="zoom" aria-controls="study-viewport" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="plus" d="M10 7v6"/></svg>
+          <span>放大查看</span>
+        </button>
+      </figcaption>
+      <p class="screen-note">从自己的实战里挑出死活题。先算一算怎么救、怎么杀，再对照原谱。</p>
+    </figure>
+  </div>
+</section>
+
+<section id="community" data-topic="社区交流" class="chapter ink showcase" aria-labelledby="community-title">
+  <div class="wrap screen-gallery">
+    <div class="copy">
+      <div class="chapter-mark" aria-hidden="true">贰</div>
+      <h2 id="community-title">社区交流</h2>
+      <p class="lead">弈友圈、棋局讨论和棋舍</p>
+      <p class="club-note" id="club">截图里的帖子和评论由测试账号发布，棋谱也用的是示例。</p>
+      <div class="screen-list community-list" role="group" aria-label="切换弈友社区实机画面">
+        <button type="button" aria-pressed="true" aria-controls="community-home">
+          <span class="thumb"><img src="forum-threads.webp" class="feed-body" alt="" loading="lazy"></span>
+          <strong>社区首页</strong>
+          <span class="explanation">首页分为「棋艺研习」「赛事约棋」和「弈友茶馆」三个板块。</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="community-circle">
+          <span class="thumb"><img src="forum-circle.webp" class="feed-body" alt="" loading="lazy"></span>
+          <strong>弈友圈</strong>
+          <span class="explanation">这条动态附上了第 73 手的局面，问的是右上角怎么下。</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="community-talk">
+          <span class="thumb"><img src="forum-discussion.webp" alt="" loading="lazy"></span>
+          <strong>棋局讨论</strong>
+          <span class="explanation">左边看原谱，右边看评论。这条示例评论里附了三张变化图。</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="community-line">
+          <span class="thumb"><img src="variation.webp" alt="" loading="lazy"></span>
+          <strong>变化图</strong>
+          <span class="explanation">白棋先反打会怎样？第二张图标出了接下来六手棋的顺序。</span>
+        </button>
+      </div>
+    </div>
+    <figure class="screen-picture community-picture" id="community-picture">
+      <div class="art-frame">
+        <div class="screen-scroll" id="community-viewport" role="region" aria-label="弈友社区实机截图">
+          <div class="screen-page">
+            <img id="community-home" data-focus=".15" class="feed-body" src="forum-threads.webp" alt="社区帖子列表和棋艺研习、赛事约棋、弈友茶馆三个板块" width="1440" height="900" loading="lazy">
+            <img id="community-circle" data-focus=".20" class="feed-body" src="forum-circle.webp" alt="弈友圈里的第 73 手棋谱、好友动态和今日练棋记录" width="1440" height="900" loading="lazy" hidden>
+            <img id="community-talk" data-focus=".74" src="forum-discussion.webp" alt="第 73 手的棋局讨论，右侧同一条评论附有三张变化图" width="1440" height="900" loading="lazy" hidden>
+            <img id="community-line" data-focus=".41" src="variation.webp" alt="查看评论中的第二张变化图，棋盘右上角标出白一反打至黑六的顺序" width="1440" height="900" loading="lazy" hidden>
+          </div>
+        </div>
+      </div>
+      <figcaption>
+        <span aria-live="polite">实机画面　·　<span class="screen-name">社区首页</span>（示例）</span>
+        <span class="pan-hint">← 左右滑动查看 →</span>
+        <button type="button" class="zoom" aria-controls="community-viewport" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="plus" d="M10 7v6"/></svg>
+          <span>放大查看</span>
+        </button>
+      </figcaption>
+      <p class="screen-note">首页分为「棋艺研习」「赛事约棋」和「弈友茶馆」三个板块。</p>
+    </figure>
+  </div>
+</section>
+
+
+<section id="partners" class="chapter paper partners" data-topic="棋室伙伴">
+  <div class="wrap">
+    <div class="copy">
+      <div class="chapter-mark" aria-hidden="true">叁</div>
+      <h2>棋室伙伴</h2>
+      <p class="lead">今天，谁坐在你对面？</p>
+    </div>
+    <div class="friends">
+      <figure>
+        <img src="duel-rival.webp" loading="lazy" width="1800" height="1125" alt="暖灯下，菌猪在棋盘对面">
+        <figcaption><h3>菌猪</h3>挑一盘喜欢的棋谱，陪你从最想重下的那一手开始。</figcaption>
+      </figure>
+      <figure>
+        <img src="training-endgame.webp" loading="lazy" width="1800" height="1125" alt="竹林夜色中的包牛">
+        <figcaption><h3>包牛</h3>陪你收完最后几手官子，看看换个次序能不能多得一目。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="scenery" data-topic="棋室风光" class="chapter gallery ink" aria-labelledby="scenery-title">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div class="copy">
+        <div class="chapter-mark" aria-hidden="true">肆</div>
+        <h2 id="scenery-title">棋室风光</h2>
+      </div>
+      <p>在湖畔、竹林或海边，和菌猪、包牛下一盘棋。</p>
+    </div>
+    <div class="theatre">
+      <div class="room-select" role="group" aria-label="浏览棋室与实机短片">
+        <button type="button" aria-pressed="true" aria-controls="room-courtyard">庭光</button>
+        <button type="button" aria-pressed="false" aria-controls="room-bamboo">听竹</button>
+        <button type="button" aria-pressed="false" aria-controls="room-beach">听潮</button>
+        <button type="button" aria-pressed="false" aria-controls="room-film">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>实机短片
+        </button>
+      </div>
+      <div class="room-stage" aria-live="polite">
+        <figure id="room-courtyard">
+          <img loading="lazy" src="courtyard.webp" width="1920" height="1080" alt="午后临湖书斋，菌猪已在长案旁等候">
+          <figcaption><b>庭光</b>临湖书斋</figcaption>
+        </figure>
+        <figure id="room-bamboo" hidden>
+          <img loading="lazy" src="bamboo.webp" width="1920" height="1080" alt="竹林清晨，菌猪坐在听竹亭的棋盘对面">
+          <figcaption><b>听竹</b>林间小亭</figcaption>
+        </figure>
+        <figure id="room-beach" hidden>
+          <img loading="lazy" src="beach.webp" width="1920" height="1080" alt="晴日的沙滩上摆着棋盘，远处是灯塔和海湾">
+          <figcaption><b>听潮</b>灯塔海湾</figcaption>
+        </figure>
+        <figure id="room-film" hidden>
+          <video controls playsinline preload="none" poster="cover.webp" src="goban.mp4" aria-label="弈友物语客户端实机演示"></video>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+</div>
+
+<div data-page id="help" class="reader paper" hidden>
+  <div class="entries support">
+    <section id="download" data-topic="下载与安装" aria-labelledby="download-title">
+      <div class="install-banner ink">
+        <span class="kicker">弈友物语 · Windows 版</span>
+        <h2 id="download-title">下载与安装</h2>
+        <p>试玩版　/　Windows 10、11（64 位）</p>
+        <a class="download" hidden data-file="client">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M1 4.2 10.1 3v8.2H1zm10.6-1.4L23 1.1v10.1H11.6zM1 12.7h9.1V21L1 19.7zm10.6 0H23v10.2l-11.4-1.7z"/></svg>
+          下载客户端
+        </a>
+        <a class="engine" hidden data-file="engine">下载 KataGo 引擎 <span>↓</span></a>
+        <p id="offline">下载即将开放。</p>
+      </div>
+      <h3>安装步骤</h3>
+      <ol class="steps">
+        <li><strong>安装弈友物语</strong><p>双击 01 号安装包，按提示完成安装。打开弈友物语，就可以看谱、摆棋。</p></li>
+        <li><strong>按需安装 KataGo 引擎</strong><p>人机对弈和本地 AI 分析需要引擎。先关闭客户端，再用同一个 Windows 用户运行 02 号安装包。显卡需支持 OpenCL。</p></li>
+        <li><strong>进入棋室</strong><p>从桌面启动弈友物语。有本地存档的棋友，请从原头像进入，保留已有进度。</p></li>
+      </ol>
+    </section>
+    <section id="guide" data-topic="新手指南" aria-labelledby="guide-title">
+      <h2 id="guide-title">新手指南</h2>
+      <p>从一盘自己的棋开始，试着把当时犹豫的那一手再下一遍。</p>
+      <ol class="steps">
+        <li><strong>打开一盘棋</strong><p>在棋室按 <kbd>O</kbd> 打开「松月谱阁」，从「本地棋谱」选一盘棋。也可以按 <span class="keys"><kbd>Ctrl</kbd> + <kbd>O</kbd></span> 打开文件，或直接拖入十九路 SGF 棋谱。</p></li>
+        <li><strong>留下想练的局面</strong><p>拖动棋盘下方的进度条，停在想重看的那一手。按 <kbd>A</kbd> 打开研棋面板，在「笔记」里选择「死活练习」或「官子练习」。</p></li>
+        <li><strong>找包牛陪练</strong><p>按 <kbd>O</kbd> 进入「实战练习」，在题单中找到刚保存的局面，点击「续下」。</p></li>
+        <li><strong>换个角度，跟 AI 学棋</strong><p>回到原谱，按 <kbd>F6</kbd> 让 AI 接手你原来的棋，换边看它怎么下。按 <kbd>F7</kbd> 让 AI 扮演对手，自己按原来的颜色续下。开始前看一眼「我方执子」。</p></li>
+      </ol>
+      <a class="read" href="#study">查看围棋训练实机图</a>
+    </section>
+    <section id="faq" class="faq" data-topic="常见问题" aria-labelledby="faq-title">
+      <h2 id="faq-title">常见问题</h2>
+        <details>
+          <summary>第一次使用，应该先安装哪个文件？</summary>
+          <p>先安装 Windows 客户端即可查看棋谱、摆棋和练习。如果需要本地 AI 分析或人机对弈，再用同一个 Windows 用户安装 KataGo 引擎。</p>
+        </details>
+        <details>
+          <summary>可以离线练棋吗？</summary>
+          <p>可以。打谱、看谱和本地练习都可以离线进行。访问弈友圈、弈友社区和棋舍时需要联网。</p>
+        </details>
+        <details>
+          <summary>如何和朋友一起复盘？</summary>
+          <p>在客户端的对弈大厅创建私人房间，把邀请码发给朋友。双方入座后载入棋谱，就能一起研究变化。</p>
+        </details>
+        <details>
+          <summary>打开练习题后，包牛为什么不落子？</summary>
+          <p>双击题目时可以自由摆双方的棋。请确认已连接引擎，再点「与包牛续下」，包牛就会应手。</p>
+        </details>
+    </section>
+    <section id="feedback" data-topic="意见反馈" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">意见反馈</h2>
+      <p>这里可以整理和复制反馈内容，暂时还不能在线提交。请勿填写密码、验证码等私人信息。</p>
+      <label for="feedback-text">问题记录</label>
+      <textarea id="feedback-text" rows="6" spellcheck="false">客户端版本
+Windows 版本
+我做了哪些操作
+预期的结果
+实际发生的情况
+其他建议</textarea>
+      <div class="copy-row">
+        <button type="button" id="copy-feedback">复制反馈内容</button>
+        <span role="status" id="copy-result">仅复制到剪贴板，不会自动发送。</span>
+      </div>
+    </section>
+  </div>
+</div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <a class="signature" href="#cover"><img loading="lazy" src="yiyou.png" alt="弈友物语" width="2172" height="724"></a>
+    <div class="client-info">
+      <span>Windows 10 / 11（64 位）</span><span>免费试玩版</span><a href="#download">安装指南</a>
+    </div>
+    <a class="to-top" href="#cover">回到顶部 ↑</a>
+  </div>
+</footer>
+<dialog id="both" aria-labelledby="both-title">
+  <button class="close" type="button" aria-label="关闭">×</button>
+  <h2 id="both-title">下载完整版</h2>
+  <p>当前试玩版分两个文件。先安装游戏本体，关闭游戏后再安装 KataGo 引擎。</p>
+  <div class="files">
+    <a data-file="client"><b>01</b>游戏本体 <small>下载</small><svg aria-hidden="true"><use href="#down"/></svg></a>
+    <a data-file="engine"><b>02</b>KataGo 引擎 <small>下载</small><svg aria-hidden="true"><use href="#down"/></svg></a>
+  </div>
+  <p class="note">已装轻量版的棋友只需补装引擎。显卡需支持 OpenCL。</p>
+</dialog>
+</body>
+</html>

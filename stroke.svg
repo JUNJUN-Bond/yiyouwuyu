@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 154' preserveAspectRatio='none'>
+<defs>
+<filter id='dry' x='-14%' y='-30%' width='128%' height='160%' color-interpolation-filters='sRGB'>
+<feTurbulence type='fractalNoise' baseFrequency='.018 .18' numOctaves='3' seed='14' result='hair'/>
+<feDisplacementMap in='SourceGraphic' in2='hair' scale='26' xChannelSelector='R' yChannelSelector='G' result='fibres'/>
+<feTurbulence type='fractalNoise' baseFrequency='.19 .47' numOctaves='2' seed='4' result='tooth'/>
+<feDisplacementMap in='fibres' in2='tooth' scale='7' xChannelSelector='G' yChannelSelector='B'/>
+</filter>
+<linearGradient id='ink'><stop stop-color='#ffdfa6' stop-opacity='.48'/><stop stop-color='#ffdfa6' offset='.13'/><stop stop-color='#ffdfa6' offset='.84'/><stop stop-color='#ffdfa6' offset='1' stop-opacity='.65'/></linearGradient>
+</defs>
+<g filter='url(#dry)'>
+<path fill='url(#ink)' d='M64 30Q253 22 342 23T575 17L552 21L623 19L614 23L640 26L613 31L651 33L618 41L645 42L630 48L655 49L622 53L642 55L639 64L646 66L624 70L651 75L634 80L655 84L630 87L642 89L631 95L646 98L603 107L638 109L613 113L658 114L620 119L625 123L582 122L598 127Q480 124 359 128T54 133L62 130L27 130L48 124L24 124L47 120L34 112L47 106L20 104L44 101L32 90L40 86L28 80L46 76L27 72L53 68L35 61L27 58L45 54L37 46L51 42L33 38L62 36Z'/>
+<path fill='#ffdfa6' opacity='.66' d='M42 30Q113 20 212 23L88 31ZM11 47L109 30L67 44ZM418 19L590 12L539 18ZM51 138L196 132L153 138ZM492 125L654 127L555 129ZM566 34L672 27L604 37ZM516 122L649 115L626 123ZM58 104L7 113L59 109Z'/>
+</g>
+</svg>

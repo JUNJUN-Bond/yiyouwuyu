@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 120" preserveAspectRatio="none">
+<defs>
+  <filter id="stone" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency=".18 .27" numOctaves="3" seed="18" result="ink"/>
+    <feDisplacementMap in="SourceGraphic" in2="ink" scale="6" xChannelSelector="R" yChannelSelector="B"/>
+  </filter>
+</defs>
+<g filter="url(#stone)" fill="#b44129">
+  <path d="M5 3L63 4L64 115L4 116Z" fill="none" stroke="#b44129" stroke-width="4"/>
+  <path d="M9 8L59 8L60 111L8 111Z"/>
+</g></svg>
