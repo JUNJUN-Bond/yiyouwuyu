@@ -33,6 +33,21 @@ figcaption{text-align:center;margin-top:1.2em;font-family:var(--song)}
 }
 .art-frame img{width:100%;height:auto;border-radius:2px}
 
+.lab figcaption::before,.lab figcaption::after{
+  content:"";display:inline-block;margin:0 1.05em;width:3em;height:1px;vertical-align:middle;background:var(--rule)
+}
+.benefits dt{font:600 clamp(20px,1.52vw,26px)/1.44 var(--song);letter-spacing:.045em;color:var(--title)}
+
+/* 会员中心的实机图与跟随助手 */
+.mc-preview{background:linear-gradient(120deg,#fcf7ea,#f0e3c8)}
+.benefits>div{padding:1.25em 0;border-top:1px solid var(--rule)}
+.benefits dd{margin-top:.5em}
+.lab{position:relative}
+.lab .art-frame{box-shadow:0 22px 55px -17px #45271060,0 3px 0 #8f6d44}
+.nono{position:absolute;width:25%;aspect-ratio:1;top:-21%;right:-3%;background:url(nono-poses.webp) 0 50%/1000% 100%;filter:drop-shadow(0 7px 8px #210f062e)}
+
+.mc-preview .lab{min-width:0}
+
 /* 训练与社区共用一套实机图册。放大时画面在正文中铺开，顶栏始终可用。 */
 #study{background:linear-gradient(105deg,#fbf6e9fa 23%,#fbf6e9ea 53%,#f5efdfce),url(breeze.webp) center/cover}
 #community{
@@ -368,7 +383,7 @@ figcaption{text-align:center;margin-top:1.2em;font-family:var(--song)}
 .product{padding-left:max(0px,(100% - 1620px)/2);column-gap:3.2vw}
 .product .chapter{padding-block:clamp(68px,5.8vw,102px)}
 .product .wrap{width:88%}
-.product h2{font-size:clamp(36px,3.4vw,62px);letter-spacing:.07em}
+.product h2,.mc-preview h2{font-size:clamp(36px,3.4vw,62px);letter-spacing:.07em}
 .product .chapter-mark{margin-top:.18em}
 .product .gallery .chapter-mark{margin-top:0}
 #about .copy{width:48%}
@@ -457,6 +472,8 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;min-h
   .chapter{padding-block:64px}
   .dusk h2{filter:drop-shadow(0 2px 4px #26120885)}
   .split{grid-template-columns:1fr;gap:36px}
+  .lab{margin-top:7vw}
+  .nono{width:23%;right:0}
   .wrap{width:min(87%,690px)}
   .chapter h2{font-size:clamp(36px,6.3vw,46px)}
   .chapter-mark{font-size:clamp(14px,2.1vw,17px);margin-top:.45em;margin-right:.84em}
@@ -471,6 +488,9 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;min-h
 }
 @media(max-width:560px){
   .chapter{padding-block:50px}
+  .benefits dt{font-size:18px}
+  .lab{margin-top:6vw}
+  .lab figcaption::before,.lab figcaption::after{width:1.8em}
   .wrap{width:88%}
   .chapter p,.chapter dd{font-size:15px;line-height:1.85}
   .chapter .lead{font-size:19px}
@@ -537,7 +557,7 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;min-h
   #film h2,.highlights h2{font-size:clamp(27px,7vw,37px)}
   .glimpses span{font-size:14px}
   .glimpses h3{font-size:clamp(16px,4.3vw,23px)}
-  .product h2,#about h2{font-size:clamp(28px,7.6vw,39px)}
+  .product h2,#about h2,.mc-preview h2{font-size:clamp(28px,7.6vw,39px)}
   .product .screen-list strong{font-size:clamp(13px,3.9vw,17px)}
   .product .chapter-mark{font-size:14px}
   .friends{grid-template-columns:1fr;gap:30px}
@@ -592,7 +612,7 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;min-h
     transform:translateY(calc(23% * var(--pass,0))) scale(calc(1 + .065 * var(--pass,0)))
   }
   #about .copy{translate:0 calc(-3svh * var(--pass,0))}
-  .screen-picture.reveal,.friends .reveal,.theatre.reveal{
+  .screen-picture.reveal,.friends .reveal,.theatre.reveal,.lab.reveal{
     --delay:1.1;scale:calc(1 - var(--lift) * .045)
   }
   .friends figure+figure.reveal{--delay:1.38}
@@ -607,7 +627,8 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;min-h
     scale:calc(.24 + .76 * var(--arrive,1)) 1;opacity:var(--arrive,1)
   }
   .install-banner::before{transform-origin:68% 45%;scale:calc(1 + .075 * var(--pass,0))}
-  .support .reveal{--travel:17px;opacity:calc(1 - .65 * var(--lift))}
+  .lab .nono{translate:0 calc(-22px * var(--pass,0))}
+  .support .reveal,.benefits .reveal{--travel:17px;opacity:calc(1 - .65 * var(--lift))}
   .support .steps li::before{scale:calc(1 - .18 * var(--lift))}
   .toc a,.toc a::before{transition:color .18s,background-color .18s,box-shadow .18s}
   @media(max-width:900px){

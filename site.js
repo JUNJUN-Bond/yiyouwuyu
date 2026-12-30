@@ -140,13 +140,14 @@
     progress(dusk, '--lake', remaining <= 1 ? 1 : entered / (entered + remaining));
   }
   // 内页沿用首页的滚动帧和山形。目录锚点留在文档流中，只移动内层图文。
+  const member = [{section:document.querySelector('#member')}];
   const mountain = film.querySelector('.horizon');
   const layers = [
     '.screen-gallery > .copy', '.screen-picture', '.partners .copy', '.friends figure',
     '.gallery-head', '.theatre',
-    '.steps li', '.support > section > h2', '.support > section > h3'
+    '.benefits > div', '.lab', '.steps li', '.support > section > h2', '.support > section > h3'
   ].join(',');
-  for (const {sections} of topics.values()) {
+  for (const {sections} of [...topics.values(), {sections:member}]) {
     for (const entry of sections) {
       const section = entry.section;
       entry.layers = [...section.querySelectorAll(layers)];
@@ -294,7 +295,7 @@
       return;
     }
     const group = topics.get(current);
-    const {toc,sections} = group;
+    const {toc,sections} = group || {sections:member};
     const inset = header.offsetHeight + (toc && getComputedStyle(toc).gridColumnStart === '1' ? toc.offsetHeight : 0);
     const bounds = sections.map(entry => entry.section.getBoundingClientRect());
     const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
@@ -344,7 +345,7 @@
       target = target.closest('.showcase');
     }
     const group = topics.get(current);
-    const selected = group ? group.button : controls.find(link => link.hash === '#cover');
+    const selected = group ? group.button : controls.find(link => link.hash === (current === home ? '#cover' : '#member'));
     for (const control of controls) {
       if (control === selected) control.setAttribute('aria-current', 'page');
       else control.removeAttribute('aria-current');

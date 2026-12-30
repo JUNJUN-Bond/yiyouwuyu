@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="sections.css">
   <link rel="stylesheet" href="download.css">
+  <link rel="stylesheet" href="member.css">
+  <script defer src="member-data.js"></script>
+  <script defer src="member.js"></script>
   <script defer src="site.js"></script>
   <script defer src="download.js"></script>
 </head>
@@ -36,6 +39,7 @@
     <nav id="sections" aria-label="网站导航">
       <a href="#cover" aria-current="page">首页</a>
       <button type="button" aria-controls="menu-intro" aria-expanded="false">走进弈友</button>
+      <a href="#member">会员中心</a>
       <button type="button" aria-controls="menu-help" aria-expanded="false">帮助中心</button>
     </nav>
   </header>
@@ -320,6 +324,170 @@
 
 </div>
 </div>
+
+<section id="member" data-page hidden class="paper" aria-labelledby="member-title">
+  <div class="mc-shell">
+    <div class="mc-intro">
+      <div class="mc-title-row">
+        <h2 id="member-title">会员中心<span class="mc-seal" aria-hidden="true">弈友</span></h2>
+        <a href="#member-compare">对比全部权益<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+      </div>
+      <p class="mc-intro-hint"></p>
+      <picture class="mc-perch mc-pig">
+        <source media="(prefers-reduced-motion: reduce)" srcset="still-pig.webp">
+        <img src="perch-pig.webp" width="544" height="340" alt="菌猪" draggable="false" loading="lazy">
+      </picture>
+      <picture class="mc-perch mc-ox">
+        <source media="(prefers-reduced-motion: reduce)" srcset="still-ox.webp">
+        <img src="perch-ox.webp" width="544" height="340" alt="包牛" draggable="false" loading="lazy">
+      </picture>
+    </div>
+    <div class="mc-picker" role="group" aria-label="选择会员方案"></div>
+    <div class="mc-plans" aria-label="会员方案" role="group"></div>
+    <div class="mc-notes">
+      <div>
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4Z M8 5v2m0 4v2m0 4v2"/></svg>Go 首订抵扣</h3>
+        <p class="mc-go-policy"></p>
+      </div>
+      <div>
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 4 3 8 8 11 5-3 8-7 8-11V5Z M8.5 11.5l2.5 2.5 5-5"/></svg>到期保留</h3>
+        <p class="mc-retain-policy"></p>
+      </div>
+      <div>
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg>AI 服务计费</h3>
+        <p class="mc-ai-policy">Pro 订阅期间可使用 AI 助手，并获赠 API 额度。超出赠送额度的用量另行计费。</p>
+      </div>
+      <div>
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-6 6 6-6 6 6M4 17v4h16v-4"/></svg>会员升级</h3>
+        <p class="mc-upgrade-policy"></p>
+      </div>
+    </div>
+    <div class="mc-stage" role="group" aria-label="演示时段" hidden>
+      <span>演示时段</span>
+      <button type="button" data-stage="week">首发首周</button>
+      <button type="button" data-stage="month">首月第 8 天起</button>
+      <button type="button" data-stage="regular">首月结束后</button>
+    </div>
+    <section id="member-compare" aria-labelledby="mc-compare-title">
+      <div class="mc-tools">
+        <h2 id="mc-compare-title">权益逐项对比</h2>
+        <label class="mc-switch"><input type="checkbox" role="switch">只看差异</label>
+        <label class="mc-search">
+          <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+          <input type="search" placeholder="搜索权益" aria-label="搜索权益" maxlength="60">
+        </label>
+        <button type="button" class="mc-expand" aria-controls="mc-table">全部展开</button>
+      </div>
+      <div class="mc-grid">
+        <table id="mc-table" aria-label="会员权益对比"></table>
+        <div class="mc-empty" hidden>没有找到匹配的权益。<button type="button">清除筛选</button></div>
+      </div>
+      <div class="mc-meta">
+        <span aria-live="polite" aria-atomic="true"></span>
+        <p>方案预览 · 价格与权益暂定，实际开通以客户端为准。</p>
+      </div>
+    </section>
+  </div>
+  <div class="mc-preview chapter">
+  <div class="wrap split">
+    <div class="copy">
+      <span class="kicker">Pro · 深度研究</span>
+      <h2>实机体验</h2>
+      <dl class="benefits">
+        <div><dt>布局研究室</dt><dd>把同一开局的不同分支放在一起，观察多盘模拟对局。选出感兴趣的一盘，就能回到棋室复盘。</dd></div>
+        <div><dt>NoNo 跟随助手</dt><dd>在客户端设置中开启 NoNo。这个小伙伴会跟着你从首页走进棋室，也可以随时隐藏。</dd></div>
+      </dl>
+      <a class="read" href="#get-client">查看客户端版本</a>
+    </div>
+    <figure class="lab">
+      <div class="art-frame"><img src="branches.webp" loading="lazy" width="1366" height="768" alt="布局研究室同时展示八盘模拟对局"></div>
+      <span class="nono" role="img" aria-label="NoNo 跟随助手"></span>
+      <figcaption>布局研究室　·　多盘模拟</figcaption>
+    </figure>
+  </div>
+  </div>
+  <dialog id="mc-detail" aria-labelledby="mc-detail-title">
+    <div class="mc-scenic">
+      <h2 id="mc-detail-title">会员收银台<span class="mc-seal" aria-hidden="true">弈友</span></h2>
+      <div class="mc-pair" aria-hidden="true">
+        <img src="still-pig.webp" alt="" loading="lazy">
+        <img src="still-ox.webp" alt="" loading="lazy">
+      </div>
+      <button type="button" class="mc-close" aria-label="关闭收银台" autofocus>
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg>
+      </button>
+    </div>
+    <div class="mc-counter">
+      <div class="mc-choose">
+        <div class="mc-subscriptions">
+          <div class="mc-levels" role="group" aria-label="选择会员等级">
+            <button type="button" data-level="2" data-tier="2"><img src="badge-plus.webp" alt="" loading="lazy">Plus <small>系统训练</small></button>
+            <button type="button" data-level="3" data-tier="3"><img src="badge-pro.webp" alt="" loading="lazy">Pro <small>深度研究</small></button>
+          </div>
+          <div class="mc-period-head">
+            <h3>选择时长</h3>
+            <div class="mc-scroll-controls">
+              <button type="button" aria-label="向左查看套餐"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m13 4-6 6 6 6"/></svg></button>
+              <button type="button" aria-label="向右查看套餐"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg></button>
+            </div>
+          </div>
+          <div class="mc-options" role="group" aria-label="订阅时长">
+            <div class="mc-track"></div>
+          </div>
+          <div class="mc-promo" aria-live="polite" aria-atomic="true">
+            <div class="mc-nudge" hidden>
+              <svg width="25" height="25" viewBox="0 0 26 26" aria-hidden="true">
+                <path d="M10 4Q11 13 19 14Q11 15 10 24Q9 15 1 14Q9 13 10 4Z"/>
+                <path d="M20 1V9M16 5H24M21 18V23M18.5 20.5H23.5"/>
+              </svg>
+              <div class="mc-offer-copy"></div>
+              <button class="mc-accept" type="button">
+                <span></span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m5.5 3 5 5-5 5"/></svg>
+              </button>
+            </div>
+            <div class="mc-founder-slot" hidden></div>
+          </div>
+          <p class="mc-perk" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 4 2.6 7.2 8 10 5.4-2.8 8-6 8-10V5Z M8.5 11.5l2.5 2.5 5-5"/></svg>
+            订阅到期后，永久保留 Go 全部权益。
+          </p>
+        </div>
+        <div class="mc-buyout" hidden></div>
+        <div class="mc-included">
+          <div><h3></h3><a href="#member-compare">对比全部权益 <span aria-hidden="true">›</span></a></div>
+          <ul></ul>
+          <p></p>
+        </div>
+      </div>
+      <div class="mc-order">
+        <h3>订单明细<span>方案演示</span></h3>
+        <label class="mc-identity">试算身份<select class="mc-profile"></select></label>
+        <label class="mc-remaining" hidden>原周期剩余 <output for="mc-percent">50%</output>
+          <input id="mc-percent" type="range" min="1" max="100" step="1" value="50">
+        </label>
+        <div class="mc-lines"></div>
+        <div class="mc-total" aria-live="polite" aria-atomic="true"><span>本次应付</span><b>¥<strong></strong></b></div>
+        <div class="mc-paybox">
+          <div class="mc-methods" role="group" aria-label="模拟支付方式">
+            <button type="button" data-pay="wx" aria-pressed="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="#12ad62" d="M3.5 15C-4 5 13-2 17.5 8 12 7.7 8 12 9.4 17H6l-3.8 2Z"/><path fill="#12ad62" d="M20 20c6-4 2-12-5-10s-6 10 1 11h2l3 1z"/><path stroke="#fff" stroke-width="2.2" d="M6 8h.01M11 8h.01M14 14h.01M19 14h.01"/></svg>微信支付
+            </button>
+            <button type="button" data-pay="ali" aria-pressed="false"><span aria-hidden="true">支</span>支付宝</button>
+          </div>
+          <div class="mc-code" role="img" aria-label="不可扫描的演示码"><canvas width="132" height="132"></canvas><span>演示</span></div>
+          <button type="button" class="mc-pay">模拟支付</button>
+          <p>仅供演示，不生成订单或扣款</p>
+        </div>
+        <div class="mc-receipt" hidden>
+          <svg viewBox="0 0 36 36" width="44" height="44" aria-hidden="true"><circle cx="18" cy="18" r="16"/><path d="m10 18 5 5 11-11"/></svg>
+          <b role="status">模拟支付完成</b>
+          <p>未实际扣款，会员状态未改变</p>
+          <button type="button" class="mc-back">返回试算</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</section>
 
 <div data-page id="help" class="reader paper" hidden>
   <div class="entries support">
